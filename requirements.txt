@@ -1,0 +1,6 @@
+pbixray
+python-docx
+pandas
+numpy
+matplotlib
+ 
