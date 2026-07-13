@@ -1,5 +1,0 @@
-# Caminho da pasta onde estão os arquivos .pbix (sem descompactar!)
-PASTA_DASHBOARDS=C:/dashboards
-
-# Pasta onde os .docx serão salvos (um arquivo por dashboard)
-PASTA_SAIDA=documentacao_dashboards
